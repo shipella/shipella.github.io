@@ -1,0 +1,26 @@
+# Brian Shipella — Portfolio
+
+**Author:** Brian Shipella
+
+**Developer signature:** SHIPELLA.STUDIO
+
+[Live portfolio](https://shipella.github.io/) · [Latest projects — Page 4](https://shipella.github.io/#page4)
+
+The latest-projects section showcases eleven project workspaces using locally hosted, optimized previews from their supplied screenshot folders. Private repositories are explicitly marked and offer an access-request link. PDF TZ is a screenshot-only archive, not a runnable application.
+
+## Run locally
+
+```powershell
+python -m http.server 8080
+```
+
+Open `http://localhost:8080/#page4`. This is a static site; it does not need Node dependencies or a build step. Existing JavaScript dependencies are vendored in `js/`; Google Fonts requires network access.
+
+## Structure
+
+- `index.html`: seven portfolio sections, with Latest Projects at `#page4` and the original project cards and hover backgrounds preserved separately at `#page5`
+- `css/projects.css`: responsive project showcase styles
+- `images/projects/`: optimized project previews
+- `js/scripts.js`: existing page navigation and interactions
+
+Project screenshots may show references or older builds and do not certify current release functionality. Existing template, library, artwork and third-party credits remain applicable. Brian Shipella's signature identifies the portfolio developer, not ownership of third-party trademarks or artwork.
