@@ -23,11 +23,11 @@ Open `http://localhost:8080/#page4`. This is a static site; it does not need Nod
 - `images/projects/`: optimized project previews
 - `js/scripts.js`: existing page navigation and interactions
 - `certificates.html`: my three supplied certificate documents and software skills
-- `css/profile.css`: scoped résumé, skills and certificate-page styling
+- `css/profile.css`: styling for the separate certificate page only; not loaded by the original portfolio
 - `certificates/` and `images/certificates/`: the three explicitly supplied documents and optimized previews
 - `cv.pdf`: my public-safe CV; private home/birth/referee details are omitted
 
-The main résumé shows career highlights, not a full CV transcript. Full professional history stays in the CV download. The Cisco document's validity ended on 24 October 2026; the site does not claim a current renewal or independent issuer verification.
+The original portfolio layout, About me, Contact, skills and home CV button are preserved. Education lists qualifications, schools and dates only. The separate certificates page is linked from the menu. Full professional history stays in the CV download. The Cisco document's validity ended on 24 October 2026; the site does not claim a current renewal or independent issuer verification.
 
 Content/privacy/regression checks: `python -m unittest discover -s tests -v` (Python and `pypdf` required for the PDF check). The website itself still has no build-time dependency.
 

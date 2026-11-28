@@ -1,5 +1,13 @@
 # Profile and certificates review
 
+## Owner-requested restoration — supersedes the profile review below
+
+The owner requested restoration of the original page formats. Home, core skills, both project sections, About me and Contact now match `d42561b` exactly. The résumé retains its original layout and experience column; only education entries are updated to qualification, school and dates, without descriptions. Home contains only its original Download my CV button. Certificates remain on the separate page, reachable from the menu.
+
+Seven regression tests and Chrome checks at 1440×900, 390×844 and 320×844 pass. Original carousel and contact-form markup are restored, not redesigned. The original contact form's GitHub Pages backend limitation remains unchanged.
+
+**Restoration review: 8/10 — PASS for the requested scope.** jakub-krehel: original UI, layout, typography, color and copy preserved; no new control styles on original pages. designer-skills: original hierarchy, grouping, alignment and figure-ground preserved rather than reinterpreted. Follow-up: none required for this restoration; legacy accessibility and contact-form functionality are outside this change. The earlier review below records the superseded implementation, not the current main-page design.
+
 ## Scope
 
 My updated profile sections, certificates page and public CV, retaining my existing charcoal/yellow identity. The two project sections are protected by byte-for-byte regression tests. This is a local implementation review, not independent certificate authentication or a full legacy-site accessibility audit.
