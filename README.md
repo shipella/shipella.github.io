@@ -22,5 +22,13 @@ Open `http://localhost:8080/#page4`. This is a static site; it does not need Nod
 - `css/projects.css`: responsive project showcase styles
 - `images/projects/`: optimized project previews
 - `js/scripts.js`: existing page navigation and interactions
+- `certificates.html`: my three supplied certificate documents and software skills
+- `css/profile.css`: scoped résumé, skills and certificate-page styling
+- `certificates/` and `images/certificates/`: the three explicitly supplied documents and optimized previews
+- `cv.pdf`: my public-safe CV; private home/birth/referee details are omitted
+
+The main résumé shows career highlights, not a full CV transcript. Full professional history stays in the CV download. The Cisco document's validity ended on 24 October 2026; the site does not claim a current renewal or independent issuer verification.
+
+Content/privacy/regression checks: `python -m unittest discover -s tests -v` (Python and `pypdf` required for the PDF check). The website itself still has no build-time dependency.
 
 Project screenshots may show references or older builds and do not certify current release functionality. Existing template, library, artwork and third-party credits remain applicable. Brian Shipella's signature identifies the portfolio developer, not ownership of third-party trademarks or artwork.
