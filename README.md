@@ -24,10 +24,16 @@ Open `http://localhost:8080/#page4`. This is a static site; it does not need Nod
 - `js/scripts.js`: existing page navigation and interactions
 - `certificates.html`: my three supplied certificate documents and software skills
 - `css/profile.css`: styling for the separate certificate page only; not loaded by the original portfolio
+- `css/portfolio-updates.css`: isolated latest-project tiles, integrated credentials section and preview dialog styles
+- `js/portfolio-updates.js`: click-to-enlarge image previews, focus restoration and background-scroll handling
 - `certificates/` and `images/certificates/`: the three explicitly supplied documents and optimized previews
 - `cv.pdf`: my public-safe CV; private home/birth/referee details are omitted
 
-The original portfolio layout, About me, Contact, skills and home CV button are preserved. Education lists qualifications, schools and dates only. The separate certificates page is linked from the menu. Full professional history stays in the CV download. The Cisco document's validity ended on 24 October 2026; the site does not claim a current renewal or independent issuer verification.
+Home, core skills, Earlier Projects, About me and Contact retain their original markup and style. Education lists qualifications, schools and dates only. Experience includes the six updated CV roles plus the earlier website-listed Techno Brain role, in the original résumé row format.
+
+Certificates and coding/frontend skills are together in the scrolling portfolio immediately after Page 3 (`#certificates`). The older `certificates.html` URL remains available. Existing `#page4`–`#page7` links keep their destinations; pagepiling now has eight sections.
+
+All 11 Latest Projects tiles use first-person descriptions, clickable enlarged previews and a yellow **View repository** link, including private repositories. The viewer closes via Close, Escape or the backdrop and restores focus. Private repository permissions are unchanged. The Cisco document's validity ended on 24 October 2026; no renewal or independent issuer verification is claimed.
 
 Content/privacy/regression checks: `python -m unittest discover -s tests -v` (Python and `pypdf` required for the PDF check). The website itself still has no build-time dependency.
 

@@ -1,5 +1,17 @@
 # Profile and certificates review
 
+## Current scoped update — supersedes the records below
+
+The owner approved updating work information in the original résumé layout, inserting certificates and coding/frontend skills directly after Page 3, and improving Latest Projects only. All 11 projects have first-person descriptions, enlarged screenshot previews and yellow repository links, including private repositories. Repository visibility is unchanged.
+
+Nine regression/content tests pass. Chrome at 1440×900, 390×844 and 320×844 confirms six CV roles plus the retained earlier Techno Brain role, three education rows without descriptions, eight-section navigation order, three certificate documents, four coding skill groups, 11 repository links and 33 preview open/close cycles. Close, Escape, backdrop dismissal, keyboard focus return and no background page navigation while a preview is open are checked. No horizontal overflow or uncaught JavaScript errors appeared.
+
+**Current scoped review: 8.5/10 — PASS.**
+
+- **jakub-krehel:** original résumé structure and typography retained; consistent image-led tile layout; first-person writing; readable charcoal/yellow controls; named buttons and native modal with visible keyboard focus, Close/Escape support and focus restoration. Unrelated original page markup is regression-protected.
+- **designer-skills:** heading-to-grid hierarchy is clear; consistent image/title/actions establish similarity; card boundaries keep descriptions and actions in a common region; proximity groups metadata; aligned tile edges establish continuity; restrained section rules imply closure; dark scrim clearly separates the preview from its background.
+- **Follow-up priorities:** real screen-reader and mobile-hardware checks remain advisable. Legacy carousel, contact-form backend and original-page contrast are outside this scoped update.
+
 ## Owner-requested restoration — supersedes the profile review below
 
 The owner requested restoration of the original page formats. Home, core skills, both project sections, About me and Contact now match `d42561b` exactly. The résumé retains its original layout and experience column; only education entries are updated to qualification, school and dates, without descriptions. Home contains only its original Download my CV button. Certificates remain on the separate page, reachable from the menu.

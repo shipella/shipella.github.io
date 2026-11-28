@@ -1,0 +1,67 @@
+/* Isolated to the new credentials section, latest projects and image viewer. */
+.credentials-section { background: #202020 !important; }
+.credentials-content { padding-block: 10rem 8rem; }
+.credentials-heading { max-width: 760px; margin-bottom: 2.5rem; }
+.credentials-heading h2 { font-size: clamp(26px, 3vw, 38px); line-height: 1.3; margin-block: 1rem 1.5rem; text-wrap: balance; }
+.credentials-section p { color: #d0d0d0; font-size: 15px; line-height: 1.7; }
+.credentials-section .credentials-eyebrow { color: #ffeb00; font-size: 12px; letter-spacing: .1em; font-weight: 600; }
+.credential-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px; }
+.credential-tile { min-width: 0; background: #282828; border: 1px solid #494949; display: flex; flex-direction: column; }
+.credential-image { display: block; flex-shrink: 0; aspect-ratio: 1.414; padding: 10px; background: #f4f3ec; }
+.credential-image img { width: 100%; height: 100%; display: block; object-fit: contain; }
+.credential-copy { padding: 24px; flex: 1; display: flex; flex-direction: column; }
+.credential-copy h3 { color: #fff; font-size: 19px; line-height: 1.4; margin-block: 10px 14px; text-wrap: balance; }
+.credential-copy p { font-size: 13px; }
+.credential-copy .credential-date { color: #dbcf88; margin: 0; }
+.credential-copy .credential-status { color: #ffeb00; margin-block: auto 0; padding-block: 16px 8px; }
+.credential-download { display: inline-flex; width: fit-content; min-height: 44px; gap: 12px; align-items: center; color: #ffeb00; font-size: 13px; text-decoration: underline; text-underline-offset: 4px; }
+.credentials-section .credentials-note { margin-block: 24px 0; color: #bbb; font-size: 13px; max-width: 80ch; }
+.coding-skills { margin-top: 48px; padding-top: 32px; border-top: 1px solid #555; }
+.coding-skills > h3 { color: #fff; font-size: 25px; line-height: 1.4; margin-bottom: 16px; }
+.coding-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 28px 40px; margin-top: 32px; }
+.coding-group h4 { color: #fff; font-size: 17px; line-height: 1.4; margin-block: 0 16px; }
+.coding-group ul { display: flex; flex-wrap: wrap; list-style: none; gap: 8px; padding: 0; margin: 0; }
+.coding-group li { border: 1px solid #555; padding: 7px 12px; color: #ddd; font-size: 13px; line-height: 1.5; }
+.credentials-section a:focus-visible { outline: 2px solid #ffeb00; outline-offset: 4px; }
+.credentials-section a:hover { color: #fff; }
+.projects-section .work-grid { gap: 24px; align-items: stretch; }
+.projects-section .work-card { border-color: #484848; border-radius: 10px; overflow: hidden; box-shadow: 0 5px 18px rgb(0 0 0 / .14); }
+.project-preview { position: relative; display: block; width: 100%; padding: 0; border: 0; background: #141414; color: #fff; cursor: zoom-in; text-align: start; font: inherit; }
+.project-preview .work-image { aspect-ratio: 16/10; padding: 10px; background: linear-gradient(145deg,#353535,#141414); }
+.preview-hint { position: absolute; inset-inline-end: 12px; bottom: 12px; padding: 6px 9px; background: rgb(20 20 20 / .94); color: #fff; border: 1px solid #666; border-radius: 3px; font-size: 11px; line-height: 1.5; }
+.projects-section .work-copy { padding: 24px; }
+.projects-section .work-description { font-size: 14px; }
+.projects-section .work-access { padding-top: 12px; margin-bottom: 12px; }
+.projects-section .work-actions { align-items: stretch; }
+.repository-button { display: inline-flex; min-height: 46px; align-items: center; justify-content: space-between; gap: 20px; padding: 12px 16px; border: 1px solid #ffeb00; border-radius: 4px; background: #ffeb00; color: #202020; font-size: 14px; line-height: 1.5; font-weight: 600; }
+.repository-button:hover { background: #fff; border-color: #fff; color: #202020; }
+.project-preview:focus-visible, .repository-button:focus-visible { outline: 3px solid #fff; outline-offset: -4px; }
+.project-preview-dialog { width: min(1220px,calc(100% - 40px)); max-width: none; max-height: calc(100dvh - 40px); margin: auto; padding: 0; border: 1px solid #666; border-radius: 8px; background: #202020; color: #fff; overflow: auto; box-shadow: 0 24px 80px rgb(0 0 0 / .6); }
+.project-preview-dialog::backdrop { background: rgb(0 0 0 / .88); }
+.project-preview-dialog:not([open]) { display: none; }
+.preview-toolbar { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 16px; background: #202020; border-bottom: 1px solid #555; padding: 16px 20px; }
+.preview-toolbar h2 { margin: 0; font-size: 18px; line-height: 1.5; color: #fff; }
+.preview-close { flex-shrink: 0; min-height: 44px; padding: 8px 14px; border: 1px solid #777; border-radius: 4px; font: inherit; font-size: 14px; color: #fff; background: #303030; cursor: pointer; }
+.preview-close:focus-visible { outline: 2px solid #ffeb00; outline-offset: 3px; }
+.preview-stage { padding: 16px; display: flex; justify-content: center; background: #121212; }
+.preview-stage img { display: block; width: auto; height: auto; max-width: 100%; max-height: calc(100dvh - 170px); object-fit: contain; }
+.preview-stage img[hidden] { display: none; }
+#preview-error { padding: 20px; color: #fff; font-size: 15px; }
+@media (max-width: 1000px) {
+  .credential-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 650px) {
+  .credentials-content { padding-block: 8rem; }
+  .credential-grid, .coding-grid { grid-template-columns: minmax(0,1fr); }
+  .credential-copy { padding: 20px; }
+  .project-preview-dialog { width: calc(100% - 20px); max-height: calc(100dvh - 20px); }
+  .preview-toolbar { padding: 12px; }
+  .preview-toolbar h2 { font-size: 16px; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .projects-section .work-card { transition: border-color 160ms ease-out, box-shadow 160ms ease-out; }
+  .projects-section .work-card:hover { border-color: #8b854a; box-shadow: 0 10px 24px rgb(0 0 0 / .25); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .project-preview *, .project-preview-dialog *, .credentials-section *, .projects-section .work-card { transition: none !important; animation: none !important; }
+}
